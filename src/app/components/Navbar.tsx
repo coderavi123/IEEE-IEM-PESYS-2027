@@ -358,7 +358,7 @@ export default function Navbar() {
 
             <p className="mt-3 max-w-[820px] text-[19px] font-bold leading-tight tracking-[0.01em] text-slate-600 xl:text-[21px]">
 
-              Integrated Energy Systems, Microgrids & Power Engineering
+              Integrated Energy, Microgrids & Power Engineering
 
               Systems
 

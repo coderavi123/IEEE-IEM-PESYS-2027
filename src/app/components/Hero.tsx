@@ -169,7 +169,7 @@ export default function Hero() {
 
           {/* MAIN TITLE */}
           <h1 className="mx-auto mt-7 max-w-6xl text-4xl font-black leading-[1.08] tracking-tight text-white sm:text-5xl md:text-6xl lg:text-[68px]">
-            Integrated Energy Systems, Microgrids &amp; Power Engineering
+            Integrated Energy, Microgrids &amp; Power Engineering
             Systems
             <span className="text-emerald-100">
               {" "}
