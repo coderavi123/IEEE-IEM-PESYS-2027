@@ -1,3 +1,4 @@
+
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 
@@ -31,15 +32,11 @@ const committeeSections: {
     title: "General Chair",
     members: [
       {
-        name: "To Be Announced",
+        name: "Prof. Dr. Sivaneasan Bala Krishnan",
         role: "General Chair",
       },
       {
-        name: "To Be Announced",
-        role: "General Chair",
-      },
-      {
-        name: "To Be Announced",
+        name: "Dr. Lai Kai Xian",
         role: "General Chair",
       },
     ],
@@ -49,7 +46,7 @@ const committeeSections: {
     title: "General Co-Chair",
     members: [
       {
-        name: "To Be Announced",
+        name: "Dr. Subhajit Kar",
         role: "General Co-Chair",
       },
     ],
@@ -60,22 +57,22 @@ const committeeSections: {
     members: [
       {
         name: "Prof. Dr. Sourav Das",
-        role: "Technical Program Committee",
+        role: "TPC Chair",
         photo: "/committee/sourav-das.jpg",
       },
       {
         name: "Prof. Dr. Unmesha Ray",
-        role: "Technical Program Committee",
+        role: "TPC Chair",
         photo: "/committee/unmesha-ray_chaudhury.jpeg",
       },
       {
         name: "Prof. Dr. Deepro Sen",
-        role: "Technical Program Committee",
+        role: "TPC Chair",
         photo: "/committee/Prof-Deepro-Sen.jpeg",
       },
       {
         name: "Prof. Sayak Mondal",
-        role: "Technical Program Committee",
+        role: "TPC Chair",
         photo: "/committee/sayak-mondal.jpg",
       },
     ],
@@ -91,7 +88,7 @@ const committeeSections: {
       },
       {
         name: "Prof. Dr. Deepro Sen",
-        role: "Finance",
+        role: "Finance Chair",
         photo: "/committee/Prof-Deepro-Sen.jpeg",
       },
     ],
@@ -108,7 +105,7 @@ const committeeSections: {
       {
         name: "Prof. Debashis Jana",
         role: "Registration Chair",
-        photo: "/committee/Prof-Debashis Jana.jpg"
+        photo: "/committee/Prof-Debashis Jana.jpg",
       },
     ],
   },
@@ -116,6 +113,10 @@ const committeeSections: {
   {
     title: "Publicity Chair",
     members: [
+      {
+        name: "Prof Dhivya Sampath Kumar",
+        role: "Publicity Chair",
+      },
       {
         name: "Prof. Dr. Sourav Das",
         role: "Publicity Chair",
@@ -126,7 +127,12 @@ const committeeSections: {
 
   {
     title: "Local Arrangement Chair",
-    members: [],
+    members: [
+      {
+        name: "Dr. Muhammad M. Roomi",
+        role: "Local Arrangement Chair",
+      },
+    ],
   },
 
   {
@@ -138,11 +144,12 @@ const committeeSections: {
         photo: "/committee/unmesha-ray_chaudhury.jpeg",
       },
       {
-        name: "To Be Announced",
+        // Confirm the complete surname before final publication.
+        name: "Prof. Dr. Muhammad Ramadan Saifu…",
         role: "Publication Chair",
       },
       {
-        name: "To Be Announced",
+        name: "Dr. Jiaxin Dong",
         role: "Publication Chair",
       },
     ],
@@ -153,13 +160,12 @@ const committeeSections: {
     members: [
       {
         name: "Prof. Dr. Debasis Chatterjee",
-        role: "Industry & Technical Chair",
+        role: "Industry Chair",
         photo: "/committee/debasis-chatterjee.jpg",
       },
       {
-        name: "Prof. Dr. Deepro Sen",
-        role: "Industry & Technical Chair",
-        photo: "/committee/Prof-Deepro-Sen.jpeg",
+        name: "Prof. Dr. Anurag Sharma",
+        role: "Technical Chair",
       },
     ],
   },
@@ -169,23 +175,13 @@ const committeeSections: {
     members: [
       {
         name: "Abhik Biswas",
-        role: "Website Chair",
+        role: "Web Chair",
         photo: "/committee/abhik-biswas.jpg",
       },
       {
         name: "Prof. Dr. Unmesha Ray",
-        role: "Website Chair",
+        role: "Web Committee",
         photo: "/committee/unmesha-ray_chaudhury.jpeg",
-      },
-      {
-        name: "Prof. Dr. Deepro Sen",
-        role: "Website Chair",
-        photo: "/committee/Prof-Deepro-Sen.jpeg",
-      },
-      {
-        name: "Prof. Dr. Sourav Das",
-        role: "Website Chair",
-        photo: "/committee/sourav-das.jpg",
       },
     ],
   },
@@ -197,8 +193,7 @@ function getInitials(name: string) {
   }
 
   return name
-    .replace("Dr.", "")
-    .replace("Prof.", "")
+    .replace(/\b(Prof|Dr)\.?\s*/g, "")
     .replace(/\./g, "")
     .trim()
     .split(/\s+/)
@@ -234,7 +229,7 @@ function MemberCard({ member }: { member: Member }) {
           <img
             src={member.photo}
             alt={member.name}
-            className="h-full w-full object-contain bg-slate-100 p-1 transition-transform duration-300 group-hover:scale-105"
+            className="h-full w-full bg-slate-100 object-contain p-1 transition-transform duration-300 group-hover:scale-105"
           />
         ) : (
           <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-emerald-50 to-green-100">
@@ -245,7 +240,7 @@ function MemberCard({ member }: { member: Member }) {
         )}
       </div>
 
-      {/* Name */}
+      {/* Member Details */}
       <div className="mt-6">
         <h3
           className={`text-lg font-bold ${
@@ -255,7 +250,7 @@ function MemberCard({ member }: { member: Member }) {
           {member.name}
         </h3>
 
-        {/* Highlight */}
+        {/* Decorative Underline */}
         {!isTBA && (
           <div className="mx-auto mt-3 h-1 w-12 rounded-full bg-gradient-to-r from-emerald-400 to-green-700" />
         )}
@@ -303,27 +298,27 @@ export default function CommitteePage() {
       {/* Committee */}
       <section className="px-6 py-20">
         <div className="mx-auto max-w-7xl">
-          {/* Heading */}
+          {/* Section Heading */}
           <div className="mb-14 text-center">
             <p className="text-sm font-semibold uppercase tracking-[0.22em] text-emerald-600">
               Committee Members
             </p>
 
             <h2 className="mt-4 text-4xl font-bold tracking-tight text-slate-900">
-              Organizing & Technical Committee
+              Organizing &amp; Technical Committee
             </h2>
 
             <div className="mx-auto mt-5 h-1 w-14 rounded-full bg-emerald-600" />
           </div>
 
-          {/* Sections */}
+          {/* Committee Sections */}
           <div className="space-y-10">
             {committeeSections.map((section) => (
               <section
                 key={section.title}
                 className="rounded-3xl border border-slate-200 bg-white p-7 shadow-sm sm:p-9"
               >
-                {/* Section title */}
+                {/* Committee Title */}
                 <div className="mb-8 flex items-center gap-4">
                   <div className="h-9 w-1 rounded-full bg-emerald-500" />
 
@@ -332,13 +327,12 @@ export default function CommitteePage() {
                   </h3>
                 </div>
 
-                {/* Empty section */}
+                {/* Empty Section */}
                 {section.members.length === 0 ? (
                   <div className="mx-auto max-w-xl rounded-2xl border border-dashed border-slate-300 bg-slate-50 px-6 py-10 text-center">
                     <p className="font-semibold text-slate-500">
                       To Be Announced
                     </p>
-
                     <p className="mt-2 text-sm text-slate-400">
                       Details will be updated soon.
                     </p>
