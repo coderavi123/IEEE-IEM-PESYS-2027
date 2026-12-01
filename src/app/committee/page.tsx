@@ -71,7 +71,7 @@ const committeeSections: {
         photo: "/committee/Prof-Deepro-Sen.jpeg",
       },
       {
-        name: "Prof. Sayak Mondal",
+        name: "Prof. Dr. Sayak Mondal",
         role: "TPC Chair",
         photo: "/committee/sayak-mondal.jpg",
       },
@@ -98,7 +98,7 @@ const committeeSections: {
     title: "Registration Chair",
     members: [
       {
-        name: "Prof. Sayak Mondal",
+        name: "Prof. Dr. Sayak Mondal",
         role: "Registration Chair",
         photo: "/committee/sayak-mondal.jpg",
       },
@@ -145,7 +145,7 @@ const committeeSections: {
       },
       {
         // Confirm the complete surname before final publication.
-        name: "Prof. Dr. Muhammad Ramadan Saifu…",
+        name: "Prof. Dr. Muhammad Ramadan Saifuddin",
         role: "Publication Chair",
       },
       {
