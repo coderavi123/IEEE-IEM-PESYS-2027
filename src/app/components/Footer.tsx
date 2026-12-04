@@ -1,3 +1,4 @@
+
 import Link from "next/link";
 
 export default function Footer() {
@@ -16,38 +17,26 @@ export default function Footer() {
       <div className="relative mx-auto max-w-7xl px-6 py-16 lg:px-8 lg:py-20">
         {/* Main Footer */}
         <div className="grid gap-12 lg:grid-cols-[1.4fr_0.8fr_0.8fr_1.3fr]">
+
           {/* ===================================================== */}
-          {/* BRAND                                                  */}
+          {/* BRAND - IEEE LOGO REMOVED PENDING APPROVAL            */}
           {/* ===================================================== */}
 
           <div>
-            <div className="flex items-center gap-5">
-              {/* IEEE LOGO */}
-              <Link
-                href="/"
-                className="flex h-[78px] w-[78px] shrink-0 items-center justify-center rounded-2xl bg-white p-3 transition duration-300 hover:scale-[1.03]"
-              >
-                <img
-                  src="/logos/IEEE_LOGO-BG_REMOVE.png"
-                  alt="IEEE"
-                  className="h-[58px] w-[58px] object-contain"
-                />
-              </Link>
+            {/* Conference branding without IEEE logo */}
+            <div>
+              <h3 className="text-xs font-black uppercase tracking-[0.25em] text-emerald-400">
+                1st IEEE International Conference on
+              </h3>
 
-              {/* BRAND TEXT */}
-              <div>
-                <h3 className="text-xs font-black uppercase tracking-[0.25em] text-emerald-400">
-                  1st IEEE International Conference on
-                </h3>
-
-                <h3 className="mt-2 text-2xl font-black tracking-tight text-white">
-                  IEEE IEM - PESYS 2027
-                </h3>
-              </div>
+              <h3 className="mt-2 text-2xl font-black tracking-tight text-white">
+                IEEE IEM - PESYS 2027
+              </h3>
             </div>
 
+            {/* Conference Description */}
             <p className="mt-8 max-w-xl text-base leading-8 text-slate-400">
-              1st IEEE International Conference on Integrated Energy Systems,
+              1st IEEE International Conference on Integrated Energy,
               Microgrids &amp; Power Engineering Systems.
             </p>
 
@@ -56,7 +45,7 @@ export default function Footer() {
               University of Engineering &amp; Management, Kolkata, India.
             </p>
 
-            {/* DATE + LOCATION */}
+            {/* Date and Location */}
             <div className="mt-7 flex flex-wrap gap-3">
               <span className="rounded-full border border-white/10 bg-white/5 px-5 py-2.5 text-sm font-semibold text-slate-300">
                 21st - 23rd June, 2027
@@ -69,7 +58,7 @@ export default function Footer() {
           </div>
 
           {/* ===================================================== */}
-          {/* QUICK LINKS                                            */}
+          {/* QUICK LINKS                                           */}
           {/* ===================================================== */}
 
           <div>
@@ -130,7 +119,7 @@ export default function Footer() {
           </div>
 
           {/* ===================================================== */}
-          {/* CONFERENCE                                             */}
+          {/* CONFERENCE                                            */}
           {/* ===================================================== */}
 
           <div>
@@ -170,7 +159,7 @@ export default function Footer() {
           </div>
 
           {/* ===================================================== */}
-          {/* SUPPORTED BY                                           */}
+          {/* SUPPORTED BY                                          */}
           {/* ===================================================== */}
 
           <div>
@@ -179,6 +168,7 @@ export default function Footer() {
             </h4>
 
             <div className="mt-7 grid grid-cols-2 gap-5">
+
               {/* IEM */}
               <div className="flex h-[110px] items-center justify-center rounded-2xl bg-white px-5 py-4 shadow-lg transition duration-300 hover:-translate-y-1">
                 <img
@@ -205,19 +195,22 @@ export default function Footer() {
                   className="h-[78px] w-[270px] object-contain"
                 />
               </div>
+
+              {/* Smart Society USA */}
               <div className="col-span-2 flex h-[110px] items-center justify-center rounded-2xl bg-white px-6 py-4 shadow-lg transition duration-300 hover:-translate-y-1">
                 <img
                   src="/logos/smart-society-usa.jpg"
-                  alt="IEEE Smart Society USA"
+                  alt="Smart Society USA"
                   className="h-[78px] w-[270px] object-contain"
                 />
               </div>
+
             </div>
           </div>
         </div>
 
         {/* ===================================================== */}
-        {/* DIVIDER                                                */}
+        {/* BOTTOM DIVIDER                                         */}
         {/* ===================================================== */}
 
         <div className="mt-14 border-t border-white/10 pt-7">
@@ -228,12 +221,10 @@ export default function Footer() {
               </p>
 
               <p className="mt-1 text-slate-600">
-                Institute of Engineering &amp; Management · University of
-                Engineering &amp; Management
+                Institute of Engineering &amp; Management ·
+                University of Engineering &amp; Management
               </p>
             </div>
-
-            
           </div>
         </div>
       </div>

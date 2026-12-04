@@ -25,8 +25,8 @@ export default function AboutConference() {
             </h3>
 
             <p className="mt-6 text-justify text-base leading-8 text-slate-600 sm:text-lg sm:leading-9">
-              The 1st IEEE International Conference on Integrated Energy
-              Systems, Microgrids &amp; Power Engineering Systems brings
+              The 1st IEEE International Conference on Integrated Energy,
+              Microgrids &amp; Power Engineering Systems brings
               together the central themes represented by the conference:
               integrated energy systems, microgrids, and power engineering
               systems. The conference provides a professional platform for

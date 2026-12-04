@@ -25,6 +25,12 @@ const committeeSections: {
         role: "Advisory Chair",
         photo: "/committee/banani-chakrabarty.jpg",
       },
+      {
+        name: "Prof. Dr. Rajashree Paul",
+        role: "Advisory Chair",
+        photo: "/committee/rajashree-paul.jpg",
+      },
+      
     ],
   },
 
@@ -32,12 +38,14 @@ const committeeSections: {
     title: "General Chair",
     members: [
       {
-        name: "Prof. Dr. Sivaneasan Bala Krishnan",
-        role: "General Chair",
-      },
+  name: "Prof. Dr. Sivaneasan Bala Krishnan",
+  role: "General Chair",
+  photo: "/committee/sivaneasan-bala-krishnan.jpg",
+},
       {
         name: "Dr. Lai Kai Xian",
         role: "General Chair",
+        photo: "/committee/lai-kai-xian.jpg",
       },
     ],
   },
@@ -48,6 +56,7 @@ const committeeSections: {
       {
         name: "Dr. Subhajit Kar",
         role: "General Co-Chair",
+        photo: "/committee/Dr-subhajit-kar.jpg",
       },
     ],
   },
@@ -116,6 +125,7 @@ const committeeSections: {
       {
         name: "Prof Dhivya Sampath Kumar",
         role: "Publicity Chair",
+        photo: "/committee/dhivya-sampath-kumar.jpg",
       },
       {
         name: "Prof. Dr. Sourav Das",
@@ -131,6 +141,7 @@ const committeeSections: {
       {
         name: "Dr. Muhammad M. Roomi",
         role: "Local Arrangement Chair",
+        photo: "/committee/Dr-Muhammad-M-Roomi.jpg",
       },
     ],
   },
@@ -151,6 +162,7 @@ const committeeSections: {
       {
         name: "Dr. Jiaxin Dong",
         role: "Publication Chair",
+        photo: "/committee/Jiaxin Dong.jpeg",
       },
     ],
   },

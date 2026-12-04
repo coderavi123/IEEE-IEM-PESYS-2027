@@ -30,8 +30,8 @@ export default function VenueSection() {
             </h3>
 
             <p className="mt-5 leading-7 text-green-100">
-              The 1st IEEE International Conference on Integrated Energy
-              Systems, Microgrids &amp; Power Engineering Systems will be held
+              The 1st IEEE International Conference on Integrated Energy,
+              Microgrids &amp; Power Engineering Systems will be held
               in Singapore.
             </p>
 
